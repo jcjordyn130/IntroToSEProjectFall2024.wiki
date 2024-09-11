@@ -15,4 +15,21 @@ Exception: At any step in this use case, the user can exit the e-commerce websit
 Postcondition: At any step in this use case, the user can select or search for a different product to view by clicking on its hyperlink.
 
 ## Logging into an Account (All)
+
+## Purchasing a Product (Buyer)
+
+## Checking Out from the Cart (Buyer)
+
+## Listing a Product for Sale (Seller)
+
+## Unlisting a Product (Seller)
+
+## Verifying a Product (Admin)
+
+## Verifying a User Account (Admin)
+
+## Denying a Product (Admin)
+
+## Denying a User Account (Admin)
+
 ## Put More Use Cases Below
