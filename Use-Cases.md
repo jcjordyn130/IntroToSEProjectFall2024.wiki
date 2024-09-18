@@ -16,6 +16,15 @@ Postcondition: At any step in this use case, the user can select or search for a
 
 ## Logging into an Account (All)
 
+Precondition: a user of any kind has connected to the e-commerce website.
+
+1. (LIST OF EVENTS)
+
+Exception: At any step in this use case, the user can exit the e-commerce website.
+Exception: The user can enter an invalid username or password, at which point the application informs them.
+
+Postcondition: The user in question logs into their account successfully.
+
 ## Purchasing a Product (Buyer)
 
 ## Checking Out from the Cart (Buyer)
