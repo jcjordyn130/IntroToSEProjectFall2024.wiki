@@ -14,14 +14,30 @@ Exception: At any step in this use case, the user can exit the e-commerce websit
 
 Postcondition: At any step in this use case, the user can select or search for a different product to view by clicking on its hyperlink.
 
+## Creating an Account (All)
+
+Precondition: a user who is not logged in clicks on a button to create a user account.
+
+1. The user's web browser opens an account creation page.
+2. IF the user clicks to submit their information before it is fully entered in, then a message appears to tell them that instead of the information being submitted in this incomplete state.
+3. The account information is completed by the user.
+4. IF the user clicks to submit their information when it is fully entered in (according to a sequence of regular expressions?), then a message appears to tell them that their account has been created.
+5. The user is automatically logged into their new account.
+
+Exception: At steps 1, 2, 3 and 4 in this use case, the user can exit the e-commerce website. Their account information is discarded if this occurs.
+
+Postcondition: the user is now a concurrent user, complete with an account, in the e-commerce application.
+
 ## Logging into an Account (All)
 
-Precondition: a user of any kind has connected to the e-commerce website.
+Precondition: a user of any kind has connected to the e-commerce website and has loaded the login webpage.
 
-1. (LIST OF EVENTS)
+1. The user clicks on the submit user/pass button.
+2. This action logs them into the website.
 
-Exception: At any step in this use case, the user can exit the e-commerce website.
-Exception: The user can enter an invalid username or password, at which point the application informs them.
+Exception: At any step in this use case, the user can exit the e-commerce website. They are automatically logged out if they were not already logged out.
+
+Exception: The user can enter an invalid or non-registered username or password, at which point the application informs them.
 
 Postcondition: The user in question logs into their account successfully.
 
