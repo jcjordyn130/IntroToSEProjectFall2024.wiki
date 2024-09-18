@@ -20,9 +20,9 @@ Precondition: a user who is not logged in clicks on a button to create a user ac
 
 1. The user's web browser opens an account creation page.
 2. IF the user clicks to submit their information before it is fully entered in, then a message appears to tell them that instead of the information being submitted in this incomplete state.
-3. The account information is completed by the user.
+3. The account information, including a username, the type of account and a password among other necessary information, is completed by the user.
 4. IF the user clicks to submit their information when it is fully entered in (according to a sequence of regular expressions?), then a message appears to tell them that their account has been created.
-5. The user is automatically logged into their new account.
+5. The user is not logged in immediately, but the account must be approved by an administrative user.
 
 Exception: At steps 1, 2, 3 and 4 in this use case, the user can exit the e-commerce website. Their account information is discarded if this occurs.
 
