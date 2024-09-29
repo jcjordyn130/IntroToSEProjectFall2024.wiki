@@ -1,5 +1,7 @@
 # Use Cases (IntroToSEProjectFall2024)
 
+**Please see use_case_diagram.jpg for more information.**
+
 ## Viewing a Product (All)
 
 Precondition: a user of any kind has connected to the e-commerce website.
@@ -40,6 +42,21 @@ Exception: At any step in this use case, the user can exit the e-commerce websit
 Exception: The user can enter an invalid or non-registered username or password, at which point the application informs them.
 
 Postcondition: The user in question logs into their account successfully.
+
+## Searching for a Product (All)
+
+Precondition: a user of any kind has connected to the e-commerce website.
+
+1. The user types or otherwise inputs an arbitrary search string to a search bar.
+2. The server is internally queried for all products matching this string.
+3. IF no products match, then that user is informed of this situation.
+4. OTHERWISE, a list of all products that match the string is displayed on the client side.
+
+Exception: At any step in the querying process, the user can exit the e-commerce website. The queried list/webpage can be discarded in this instance.
+
+Exception: The server returns an internal error in response to the query. The user is then informed in a similar fashion.
+
+Postcondition: The querying user's webpage is updated with the appropriate message.
 
 ## Purchasing a Product (Buyer)
 
