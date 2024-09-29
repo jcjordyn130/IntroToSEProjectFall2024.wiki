@@ -66,12 +66,7 @@ Postcondition: The querying user's webpage is updated with the appropriate messa
 
 ## Unlisting a Product (Seller)
 
-## Verifying a Product (Admin)
+## Verifying/Denying a Product (Admin)
 
-## Verifying a User Account (Admin)
+## Verifying/Denying a User Account (Admin)
 
-## Denying a Product (Admin)
-
-## Denying a User Account (Admin)
-
-## Put More Use Cases Below
