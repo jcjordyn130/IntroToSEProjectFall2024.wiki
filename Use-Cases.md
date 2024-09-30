@@ -60,9 +60,38 @@ Postcondition: The querying user's webpage is updated with the appropriate messa
 
 ## Purchasing a Product (Buyer)
 
+Precondition: A buyer account has logged in and is viewing a product.
+
+1. A button titled "Purchase" which is only visible to buyer accounts is clicked.
+2. There is a counter next to the button indicating how many of the product the buyer would like to purchase. Its hard-coded minimum is 1 unit.
+3. The specified product is added to this buyer account's cart.
+
+Exception: The buyer disconnects or logs off. Nothing happens.
+
+Exception: The buyer selects more of the product than is available. The buyer is instructed than *n* units are not available. Nothing happens to the cart.
+
 Exception: The product has run out during the purchasing process. The buyer is informed of this travesty.
 
+Postcondition: The buyer account's cart is updated and a message indicating this change is displayed.
+
 ## Checking Out from the Cart (Buyer)
+
+Precondition: A buyer account has logged in and clicked on their cart.
+
+1. The total cost of the purchase is displayed. (USD?)
+2. The quantities of each product can optionally be decremented from the cart on this webpage.
+    * This is necessary to do in case a product goes out of stock.
+3. There is a button to finalize the purchase.
+4. The button is clicked on by the buyer.
+5. The buyer is sent back to their home page and a message appears, indicating success.
+
+Exception: The buyer disconnects or logs off. Nothing happens.
+
+Exception: The cart is empty, in which case neither the cart button nor the purchase button can be selected.
+
+Exception: There are too few of some product(s) in the buyer's cart as opposed to the database, in which case the purchase is not finalized and the buyer is informed by a displayed message.
+
+Postcondition: The products purchased are decremented from the internal database.
 
 ## Listing a Product for Sale (Seller)
 
