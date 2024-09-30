@@ -20,7 +20,7 @@ Postcondition: At any step in this use case, the user can select or search for a
 
 Precondition: a user who is not logged in clicks on a button to create a user account.
 
-1. The user's web browser opens an account creation page.
+1. The user's web browser opens an account creation page. The admin type of account is not shown as an option if the user is not logged in as an admin.
 2. IF the user clicks to submit their information before it is fully entered in, then a message appears to tell them that instead of the information being submitted in this incomplete state.
 3. The account information, including a username, the type of account and a password among other necessary information, is completed by the user.
 4. IF the user clicks to submit their information when it is fully entered in (according to a sequence of regular expressions?), then a message appears to tell them that their account has been created.
@@ -60,13 +60,76 @@ Postcondition: The querying user's webpage is updated with the appropriate messa
 
 ## Purchasing a Product (Buyer)
 
+Exception: The product has run out during the purchasing process. The buyer is informed of this travesty.
+
 ## Checking Out from the Cart (Buyer)
 
 ## Listing a Product for Sale (Seller)
 
+Precondition: a seller has logged in and clicked on a button to list a new product.
+
+1. A form is displayed with the following information to fill out:
+    * Name of Product (shorter string)
+    * Description of Product (longer string)
+    * Image of Product (reasonable file size, optional field)
+    * Price (USD)
+    * Quantity Available (nonnegative integer)
+2. IF any field except the Image of Product one is NOT filled out before the Submit Product button is clicked,
+a message appears to the seller that the required information (list all required fields here) is incomplete.
+3. OTHERWISE, a submission is made for the admin(s) to verify or deny.
+4. The seller is sent back their list of products, and a message appears indicating success.
+
+Exception: The seller disconnects or logs off of the website. The form and associated submission is discarded.
+
+Exception: A product with this exact name and seller account already exists. The new quantity of this product is added to the old quantity, indicating it has been restocked.
+
+Exception: The Quantity Available field is zero. A success message appears reminding the seller to restock the product at their earliest convenience.
+
+Postcondition: The product is now listed for sale, and buyers can now view it.
+
 ## Unlisting a Product (Seller)
+
+Precondition: a seller has logged in and has selected one of their products to unlist.
+
+1. A form appears, containing the name of the product and a check box titled, "Really Unlist?"
+2. IF the form is submitted with the check box checked, then the product is removed from the application.
+3. OTHERWISE, nothing happens.
+4. The seller is sent back to their list of products on the website.
+
+Exception: The product, for some reason, is not in the internal database. The seller's products are reloaded.
+
+Exception: The seller disconnects or logs off of the website. The form's contents are discarded.
+
+Postcondition: The product is unlisted, or just removed, from the website.
 
 ## Verifying/Denying a Product (Admin)
 
+Precondition: an admin has logged in and selected a product to verify or deny.
+
+1. A form is displayed on the webpage with all the information submitted by the seller.
+2. There is a check box on the bottom of the form for the admin to select: () Verify Product for Sale.
+3. There is a button on the bottom of the form below the check box which can be clicked on to submit the form.
+4. IF the check box is filled, (*), then the product is verified for sale.
+5. OTHERWISE, the product is denied for sale.
+6. The Admin is sent back to their home page.
+
+Exception: The product can be unlisted while the admin is choosing whether to verify it. The admin is notified and cannot submit the form.
+
+Exception: The admin user can log out of or disconnect from the website, in which case the product submission by the seller is reset.
+
+Postcondition: The product submission is updated according to the admin user's decision.
+
 ## Verifying/Denying a User Account (Admin)
 
+Precondition: an admin has logged in and selected a user account to verify or deny.
+
+1. A form is displayed on the webpage with all the information submitted by the seller, including the kind of user account selected.
+2. There is a check box on the bottom of the form for the admin to select: () Verify User Account.
+3. There is a button on the bottom of the form below the check box which can be clicked on to submit the form.
+4. IF the check box is filled, (*), then the user account is verified.
+5. OTHERWISE, the user account is denied.
+6. The admin is sent back to their home page.
+
+Exception: The admin user can log out of or disconnect from the website, in which case the user account submission is reset.
+
+Postcondition: The user account submission is updated and a new account may be finalized according to the admin user's decision.
