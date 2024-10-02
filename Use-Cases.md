@@ -18,6 +18,8 @@ Postcondition: At any step in this use case, the user can select or search for a
 
 ## Creating an Account (All)
 
+**IMPORTANT**: The server side of this use case must be cryptographically secure.
+
 Precondition: a user who is not logged in clicks on a button to create a user account.
 
 1. The user's web browser opens an account creation page. The admin type of account is not shown as an option if the user is not logged in as an admin.
@@ -31,6 +33,8 @@ Exception: At steps 1, 2, 3 and 4 in this use case, the user can exit the e-comm
 Postcondition: the user is now a concurrent user, complete with an account, in the e-commerce application.
 
 ## Logging into an Account (All)
+
+**IMPORTANT**: The server side of this use case must be cryptographically secure.
 
 Precondition: a user of any kind has connected to the e-commerce website and has loaded the login webpage.
 
