@@ -1,1 +1,1 @@
-![Viewing Products drawio](https://github.com/user-attachments/assets/63fca661-66a1-440a-b2f5-6b4a9734a578)
+![Viewing Products drawio (1)](https://github.com/user-attachments/assets/10b7363e-16ac-4391-87ca-6b21107e7f30)
